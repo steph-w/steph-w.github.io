@@ -13,7 +13,13 @@
     {% endif %}
   </div>
   <p class="pub-authors">{{ article.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>
-  <p class="pub-venue"><em>{{ article.venue }},</em> {{ article.date | date: '%Y' }}.</p>
+  {% if article.venue and article.date %}
+    <p class="pub-venue">{{ article.venue }}, {{ article.date | date: '%Y' }}.</p>
+  {% elsif article.venue %}
+    <p class="pub-venue">{{ article.venue }}.</p>
+  {% elsif article.date %}
+    <p class="pub-venue">{{ article.date | date: '%Y' }}.</p>
+  {% endif %}
 
   {% assign links = "" %}
 

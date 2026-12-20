@@ -16,48 +16,37 @@ h6 {
   font-size: $base-font-size;
   line-height: $heading-line-height;
   margin: 0 0 var(--space-2);
-  font-weight: 600;
-  letter-spacing: -0.015em;
+  font-weight: 700;
 }
 
-h1 {
-  font-family: $title-font-family;
-  font-weight: 500;
+h1,
+h2,
+h3,
+h4 {
+  font-size: $heading-font-size;
+  font-weight: 700;
   font-style: normal;
-  font-size: 36px;
-  letter-spacing: -0.01em;
-}
-
-h2 {
-  font-size: rem(26);
-}
-
-h3 {
-  font-size: rem(24);
 }
 
 h4 {
-  font-size: 17px;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  color: #3a3a3a;
-  padding-bottom: var(--space-2);
-  border-bottom: 1px solid var(--color-divider);
-  margin: 0 0 var(--space-4);
+  margin: 0 0 var(--space-2);
 }
 
+// h5/h6 are sub-labels (e.g. university names under Teaching): body size, grey, regular
 h5,
 h6 {
-  font-size: 17px;
-  margin: 0 0 var(--space-2);
+  font-size: $base-font-size;
+  font-weight: normal;
+  color: var(--color-neutral-600);
+  margin: 0 0 var(--space-1);
 }
 
 p {
   margin: 0 0 var(--space-3);
 
   &.lead {
-    font-size: rem(22);
-    font-weight: 300;
+    font-size: $base-font-size;
+    font-weight: normal;
   }
 }
 
@@ -70,6 +59,7 @@ a {
   &:focus,
   &:hover {
     color: shade($action-color, 25%);
+    text-decoration: underline;
   }
 }
 

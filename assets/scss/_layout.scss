@@ -59,29 +59,29 @@ hr {
 
 .link {
   color: var(--color-accent-700);
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--color-accent-700) 40%, transparent);
+  text-decoration: none;
   text-underline-offset: 3px;
 
   &:hover {
     color: var(--color-accent-800);
-    text-decoration-color: currentColor;
+    text-decoration: underline;
   }
 }
 
 .profile-block {
   float: right;
-  width: 184px;
+  width: 200px;
   margin: 0 0 var(--space-4) var(--space-6);
 }
 
 .profile-photo {
   display: block;
-  width: 184px;
-  height: 184px;
+  width: 200px;
+  height: 230px;               // portrait crop
   margin-bottom: var(--space-4);
-  border-radius: 50%;
+  border-radius: 0;
   object-fit: cover;
+  object-position: 35% center; // face sits slightly left of centre in the source photo
   border: 1px solid var(--color-divider);
 }
 
@@ -91,17 +91,17 @@ hr {
 
 .profile-email {
   display: block;
-  font-size: 12px;
+  font-size: $base-font-size;
   margin-bottom: var(--space-2);
   word-break: break-all;
 }
 
 .intro {
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-4);
 
   p {
-    margin: 0 0 var(--space-4);
-    line-height: 1.7;
+    margin: 0 0 var(--space-3);
+    line-height: 1.5;
   }
 
   p:last-child {
@@ -120,14 +120,13 @@ hr {
 }
 
 .post-list {
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-4);
 }
 
 .logo {
   cursor: pointer;
-  font-weight: 500;
-  letter-spacing: -0.01em;
-  font-size: 36px;
+  font-weight: 700;
+  font-size: 28px;
   margin: 0;
 }
 
@@ -146,9 +145,7 @@ hr {
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 16px;
-  padding-bottom: var(--space-2);
-  border-bottom: 1px solid var(--color-divider);
-  margin-bottom: var(--space-8);
+  margin-bottom: 0;
 }
 
 .contact-icons {
@@ -169,8 +166,11 @@ hr {
 }
 
 .nav {
-  min-height: 64px;
-  margin-top: 3em;
+  margin-top: 56px;
+
+  .container {
+    padding-bottom: 0;
+  }
 }
 
 .navbar {
@@ -225,10 +225,8 @@ hr {
 
 .post-meta {
   color: $medium-gray-color;
-  text-transform: uppercase;
   display: inline-block;
-  letter-spacing: 1px;
-  font-size: rem(14);
+  font-size: $small-font-size;
   margin-bottom: 1px;
 }
 
@@ -254,7 +252,7 @@ hr {
   }
 
   a, span {
-    font-size: rem(12);
+    font-size: $small-font-size;
     padding: .5em;
   }
 
@@ -266,7 +264,7 @@ hr {
 #news-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 8px;
 }
 
 .news-row {
@@ -275,14 +273,14 @@ hr {
   align-items: baseline;
 
   p {
-    line-height: 1.65;
+    line-height: 1.5;
   }
 }
 
 .news-date {
   min-width: 84px;
   flex-shrink: 0;
-  font-size: 14px;
+  font-size: $base-font-size;
   color: var(--color-neutral-700);
   font-variant-numeric: tabular-nums;
 }
@@ -319,57 +317,33 @@ hr {
 }
 
 .page-header {
-  padding-top: var(--space-6);
+  padding-top: var(--space-2);
 }
 
 .back-link {
-  font-size: 14px;
-  margin: 0 0 var(--space-4);
+  font-size: $base-font-size;
+  margin: 0 0 var(--space-2);
 }
 
 .pub-caption {
-  font-size: 13px;
+  font-size: $small-font-size;
   color: var(--color-neutral-600);
-  font-style: italic;
-  margin: 0 0 var(--space-6);
+  margin: 0 0 var(--space-2);
 }
 
 .pub-see-all {
-  margin: var(--space-4) 0 0;
-  font-size: 14px;
+  margin: var(--space-2) 0 0;
+  font-size: $base-font-size;
 }
 
 .pub-list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-6);
-}
-
-.pub-category {
-  margin-bottom: var(--space-6);
-  padding-left: var(--space-4);
-  border-left: 3px solid var(--color-accent-700);
-
-  &:last-child {
-    margin-bottom: 0;
-  }
-
-  h5 {
-    color: #3a3a3a;
-    font-family: $base-font-family;
-    font-size: 14px;
-    letter-spacing: 0.02em;
-  }
-}
-
-.pub-category-group {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-6);
+  gap: 12px;
 }
 
 .teaching-institution {
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-3);
 
   &:last-child {
     margin-bottom: 0;
@@ -379,7 +353,7 @@ hr {
 .teaching-group {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 6px;
 }
 
 .teaching-course {
@@ -390,19 +364,19 @@ hr {
 }
 
 .teaching-course-title {
-  font-size: 16px;
+  font-size: $base-font-size;
   font-weight: 400;
 }
 
 .teaching-course-role {
   margin: 2px 0 0;
-  font-size: 14px;
+  font-size: $base-font-size;
   color: var(--color-neutral-600);
 }
 
 .teaching-course-term {
   margin: 0;
-  font-size: 14px;
+  font-size: $base-font-size;
   color: var(--color-neutral-600);
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
@@ -423,28 +397,26 @@ hr {
 
   .publication-title {
     display: inline-block;       // title container inline-block
-    font-family: $title-font-family; // Cormorant Garamond — publication titles keep the serif treatment
-    font-weight: 600;
-    font-size: 19px;
-    margin-bottom: var(--space-1);
+    font-weight: 700;
+    font-size: $base-font-size;
+    margin-bottom: 2px;
     line-height: 1.4;
   }
 
   .pub-authors {
-    font-size: 15px;
-    margin-bottom: 4px;
-    line-height: 1.55;
+    font-size: $base-font-size;
+    margin-bottom: 2px;
+    line-height: 1.5;
   }
 
   .pub-venue {
-    font-size: 14px;
+    font-size: $base-font-size;
     color: var(--color-neutral-600);
-    font-style: italic;
-    margin-bottom: 6px;
+    margin-bottom: 2px;
   }
 
   .pub-links {
-    font-size: 13px;
+    font-size: $base-font-size;
   }
   // border-bottom: 1px dashed lighten($light-gray-color, 10%);
 }
@@ -456,7 +428,7 @@ hr {
 
   p {
     margin: 0 5em;
-    font-size: rem(14);
+    font-size: $small-font-size;
     color: $medium-gray-color;
   }
 }
@@ -473,8 +445,9 @@ hr {
 .site-footer {
   @extend .clearfix;
 
-  margin-top: var(--space-8);
-  padding-top: var(--space-4);
+  margin-top: var(--space-6);
+  padding-top: var(--space-3);
+  padding-bottom: 56px;
   border-top: 1px solid var(--color-divider);
 
   a {
@@ -483,7 +456,7 @@ hr {
 
   small {
     display: block;
-    font-size: 12px;
+    font-size: $small-font-size;
     color: var(--color-neutral-600);
   }
 
@@ -557,15 +530,14 @@ hr {
   border: none;
   padding: 0;
   font-family: $base-font-family;
-  font-size: 14px;
+  font-size: $base-font-size;
   color: var(--color-accent-700);
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--color-accent-700) 40%, transparent);
+  text-decoration: none;
   text-underline-offset: 3px;
   cursor: pointer;
 
   &:hover {
     color: var(--color-accent-800);
-    text-decoration-color: currentColor;
+    text-decoration: underline;
   }
 }

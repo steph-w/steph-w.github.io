@@ -1,24 +1,44 @@
-- title: "AI in Search Reduces Publisher Referrals Without Improving User Experience: Experimental Evidence"
-  category: Algorithmic Auditing of Recommendation Systems and Online Platforms
-  venue: In Submission
-  authors: __Stephanie Wang__\*, Jeffrey Gleason*, Yakov Bart, Christo Wilson, Danaé Metaxa
-  date: 1. September 2026
-  link:
-    preprint: https://arxiv.org/pdf/2608.18352
+# Listed newest first, with ongoing (undated) work at the top. The page shows them in this order,
+# and the home page's Selected publications shows `featured` entries in this order too.
+
+- title: "Auditing Multilingual Critical Election Information from AI Chatbots During the 2026 Midterm Election"
+  venue: Working paper
+  authors: Stephanie Wang, Emma Lurie, Kevin T. Greene, Ro Encarnación, Jacob N. Shapiro, Danaé Metaxa
   featured: true
 
-- title: "What's Political on TikTok? Perceptions, Prevalence, and Patterns of Exposure to TikToks Users Perceive as Political"
-  category: Algorithmic Auditing of Recommendation Systems and Online Platforms
-  venue: International AAAI Conference on Web and Social Media (ICWSM)
-  authors: Jason Greenfield, __Stephanie Wang__, Samuel Jung, Sanjana Gautam, Kevin Yang, Danaé Metaxa
-  date: 1. May 2026
+- title: "Assessing the Effect of Generative AI Search on User Behaviors and Publisher Traffic: A Field Experiment"
+  venue: Working paper
+  authors: Stephanie Wang\*, Jeffrey Gleason\*, Yakov Bart, Christo Wilson, Danaé Metaxa
   link:
-    url: https://doi.org/10.1609/icwsm.v20i1.42675
+    preprint: https://arxiv.org/pdf/2608.18352
 
-- title: "Lower Quantity, Higher Quality: Auditing News Content and User Perceptions on Twitter/X Algorithmic versus Chronological Timelines"
-  category: Algorithmic Auditing of Recommendation Systems and Online Platforms
-  venue: ACM SIGCHI Conference on Computer-Supported Cooperative Work & Social Computing (CSCW)
-  authors: __Stephanie Wang__\*, Shengchun Huang*, Alvin Zhou, Danaé Metaxa
+- title: "AI for Legislative Analysis: Developing and Evaluating AI in Partnership with the Congressional Budget Office"
+  venue: Under review, ACM Symposium on Computer Science and Law (CS&Law)
+  authors: Stephanie Wang\*, Casey S. Chen\*, Lindsey A. Gailmard, George H. McArdle, Eric H. Schulman, Aaron T. Krupkin, Daniel E. Ho
+  date: 1. January 2027
+
+- title: "Admix: Supporting User-Led and Collective Interventions in Targeted Advertising"
+  venue: ACM CHI Conference on Human Factors in Computing Systems (CHI)
+  authors: Stephanie Wang, Princess Sampson, Mialy Rasetarinera, Danaé Metaxa
+  date: 1. April 2027
+  featured: true
+
+- title: "Accounting for Stochasticity in Studies of Large Language Model Refusal"
+  venue: Workshop on Evaluating AI in Practice at ACL
+  authors: Emma Lurie, Stephanie Wang, Sorelle A. Friedler, Danaé Metaxa
+  date: 1. July 2026
+
+- title: "Do Language Models Pass the Bechdel Test? Auditing Gender Biases in LLM-Generated Screenplays"
+  venue: ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+  authors: Megha N. Govindu, Stephanie Wang, Sorelle A. Friedler, Danaé Metaxa
+  date: 1. June 2026
+  link:
+    url: https://dl.acm.org/doi/10.1145/3805689.3812208
+  featured: true
+
+- title: "Lower Quantity, Higher Quality: Auditing News Content and User Perceptions on Twitter/X's Algorithmic versus Chronological Timelines"
+  venue: Proceedings of the ACM on Human-Computer Interaction (CSCW)
+  authors: Stephanie Wang\*, Shengchun Huang\*, Alvin Zhou, Danaé Metaxa
   date: 1. November 2024
   link:
     url: https://dl.acm.org/doi/10.1145/3687046
@@ -29,23 +49,9 @@
     url: https://blog.seas.upenn.edu/balancing-quantity-and-quality-how-x-twitters-algorithm-influences-our-consumption-of-news/
   featured: true
 
-- title: "Do Language Models Pass the Bechdel Test? Auditing Gender Biases in LLM-Generated Screenplays"
-  category: Fairness Audits of LLMs
-  venue: ACM Conference on Fairness, Accountability, and Transparency (FAccT)
-  authors: Megha N. Govindu, __Stephanie Wang__, Sorelle Friedler, Danaé Metaxa
-  date: 1. June 2026
+- title: "Training Classifiers with Natural Language Explanations"
+  venue: Annual Meeting of the Association for Computational Linguistics (ACL)
+  authors: Braden Hancock, Paroma Varma, Stephanie Wang, Martin Bringmann, Percy Liang, Chris Ré
+  date: 1. July 2018
   link:
-    url: https://dl.acm.org/doi/10.1145/3805689.3812208
-  featured: true
-
-- title: "Admix: A Design Probe Exploring End-User Agency and Collective Interventions in Targeted Advertising"
-  category: Systems & Design Interventions
-  venue: In Submission
-  date: 1. September 2026
-  authors: __Stephanie Wang__, Princess Sampson, Mialy Rasetarinera, Danaé Metaxa
-
-- title: "AI in the Legislature: Advancing and Evaluating AI in an Academic Partnership with the Congressional Budget Office"
-  category: AI for Decision-Making in Government
-  venue: Work in progress
-  date: 1. September 2026
-  authors: __Stephanie Wang__, Casey Chen, Lindsey Gailmard,  Daniel E. Ho
+    url: https://aclanthology.org/P18-1175.pdf

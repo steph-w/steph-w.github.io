@@ -19,15 +19,20 @@
 }
 
 // Typography
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@400;600&display=swap');
-$title-font-family: 'Cormorant Garamond', system-ui, sans-serif;
-$base-font-family: 'Inter', system-ui, sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap');
+$title-font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+$base-font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
 
-// Font Sizes
-$base-font-size: 15px;
+// Font Sizes: the site uses exactly three text styles.
+//   heading: $heading-font-size, bold   (name, page/section titles)
+//   body:    $base-font-size, regular   (everything else)
+//   small:   $small-font-size, regular  (used sparingly: footer, equal-contribution note, blog post dates)
+$heading-font-size: 20px;
+$base-font-size: 14px;
+$small-font-size: 12px;
 
 // Line height
-$base-line-height: 1.55;
+$base-line-height: 1.5;
 $heading-line-height: 1.12;
 
 // Other Sizes

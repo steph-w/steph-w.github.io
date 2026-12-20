@@ -6,7 +6,7 @@ title: Home
 {% include intro.html %}
 <section class="post-list">
   <div class="container">
-    <h4>UPDATES</h4>
+    <h4>Updates</h4>
     <div id="news-list">
     {% assign news_visible_count = 4 %}
     {% for post in site.data.news %}
@@ -26,7 +26,7 @@ title: Home
 </section>
 <section class="post-list">
   <div class="container">
-    <h4 class="section-heading--tight">SELECTED PUBLICATIONS</h4>
+    <h4 class="section-heading--tight">Selected publications</h4>
     <p class="pub-caption">* indicates equal contribution</p>
     {% include publication-list.html featured_only=true limit=9 %}
     <p class="pub-see-all"><a class="link" href="{{ '/publications/' | prepend: site.baseurl | prepend: site.url }}">See all publications</a></p>
@@ -35,7 +35,7 @@ title: Home
 
 <section class="post-list">
   <div class="container">
-    <h4>TEACHING</h4>
+    <h4>Teaching</h4>
 
     {% assign grouped = site.data.teaching | group_by: "institution" %}
 
