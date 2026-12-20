@@ -27,6 +27,8 @@
   venue: Workshop on Evaluating AI in Practice at ACL
   authors: Emma Lurie, Stephanie Wang, Sorelle A. Friedler, Danaé Metaxa
   date: 1. July 2026
+  link:
+    url: https://arxiv.org/abs/2609.33743
 
 - title: "Do Language Models Pass the Bechdel Test? Auditing Gender Biases in LLM-Generated Screenplays"
   venue: ACM Conference on Fairness, Accountability, and Transparency (FAccT)
