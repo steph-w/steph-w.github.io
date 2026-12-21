@@ -26,10 +26,9 @@ title: Home
 </section>
 <section class="post-list">
   <div class="container">
-    <h4 class="section-heading--tight">Selected publications</h4>
+    <h4 class="section-heading--tight">Publications</h4>
     <p class="pub-caption">* indicates equal contribution</p>
-    {% include publication-list.html featured_only=true limit=9 %}
-    <p class="pub-see-all"><a class="link" href="{{ '/publications/' | prepend: site.baseurl | prepend: site.url }}">See all publications</a></p>
+    {% include publication-list.html %}
   </div>
 </section>
 
