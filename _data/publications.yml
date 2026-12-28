@@ -3,36 +3,36 @@
 
 - title: "Auditing Multilingual Critical Election Information from AI Chatbots During the 2026 Midterm Election"
   venue: Working paper
-  authors: Stephanie Wang, Emma Lurie, Kevin T. Greene, Ro Encarnación, Jacob N. Shapiro, Danaé Metaxa
+  authors: __Stephanie Wang__, Emma Lurie, Kevin T. Greene, Ro Encarnación, Jacob N. Shapiro, Danaé Metaxa
   featured: true
 
 - title: "Assessing the Effect of Generative AI Search on User Behaviors and Publisher Traffic: A Field Experiment"
   venue: Working paper
-  authors: Stephanie Wang\*, Jeffrey Gleason\*, Yakov Bart, Christo Wilson, Danaé Metaxa
+  authors: __Stephanie Wang__\*, Jeffrey Gleason\*, Yakov Bart, Christo Wilson, Danaé Metaxa
   link:
     preprint: https://arxiv.org/pdf/2608.18352
 
 - title: "AI for Legislative Analysis: Developing and Evaluating AI in Partnership with the Congressional Budget Office"
   venue: Under review, ACM Symposium on Computer Science and Law (CS&Law)
-  authors: Stephanie Wang\*, Casey S. Chen\*, Lindsey A. Gailmard, George H. McArdle, Eric H. Schulman, Aaron T. Krupkin, Daniel E. Ho
+  authors: __Stephanie Wang__\*, Casey S. Chen\*, Lindsey A. Gailmard, George H. McArdle, Eric H. Schulman, Aaron T. Krupkin, Daniel E. Ho
   date: 1. January 2027
 
 - title: "Admix: Supporting User-Led and Collective Interventions in Targeted Advertising"
   venue: ACM Conference on Human Factors in Computing Systems (CHI)
-  authors: Stephanie Wang, Princess Sampson, Mialy Rasetarinera, Danaé Metaxa
+  authors: __Stephanie Wang__, Princess Sampson, Mialy Rasetarinera, Danaé Metaxa
   date: 1. April 2027
   featured: true
 
 - title: "Accounting for Stochasticity in Studies of Large Language Model Refusal"
   venue: Workshop on Evaluating AI in Practice at ACL
-  authors: Emma Lurie, Stephanie Wang, Sorelle A. Friedler, Danaé Metaxa
+  authors: Emma Lurie, __Stephanie Wang__, Sorelle A. Friedler, Danaé Metaxa
   date: 1. July 2026
   link:
     url: https://arxiv.org/abs/2609.33743
 
 - title: "Do Language Models Pass the Bechdel Test? Auditing Gender Biases in LLM-Generated Screenplays"
   venue: ACM Conference on Fairness, Accountability, and Transparency (FAccT)
-  authors: Megha N. Govindu, Stephanie Wang, Sorelle A. Friedler, Danaé Metaxa
+  authors: Megha N. Govindu, __Stephanie Wang__, Sorelle A. Friedler, Danaé Metaxa
   date: 1. June 2026
   link:
     url: https://dl.acm.org/doi/10.1145/3805689.3812208
@@ -40,7 +40,7 @@
 
 - title: "Lower Quantity, Higher Quality: Auditing News Content and User Perceptions on Twitter/X's Algorithmic versus Chronological Timelines"
   venue: Proceedings of the ACM on Human-Computer Interaction (CSCW)
-  authors: Stephanie Wang\*, Shengchun Huang\*, Alvin Zhou, Danaé Metaxa
+  authors: __Stephanie Wang__\*, Shengchun Huang\*, Alvin Zhou, Danaé Metaxa
   date: 1. November 2024
   link:
     url: https://dl.acm.org/doi/10.1145/3687046
@@ -53,7 +53,7 @@
 
 - title: "Training Classifiers with Natural Language Explanations"
   venue: Annual Meeting of the Association for Computational Linguistics (ACL)
-  authors: Braden Hancock, Paroma Varma, Stephanie Wang, Martin Bringmann, Percy Liang, Chris Ré
+  authors: Braden Hancock, Paroma Varma, __Stephanie Wang__, Martin Bringmann, Percy Liang, Chris Ré
   date: 1. July 2018
   link:
     url: https://aclanthology.org/P18-1175.pdf

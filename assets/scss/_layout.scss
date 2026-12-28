@@ -46,7 +46,7 @@ hr {
   margin-left: auto;
   margin-right: auto;
   max-width: 800px;
-  font-weight: normal;
+  font-weight: $body-font-weight;
 }
 
 .pull-left {
@@ -373,7 +373,7 @@ hr {
 
 .teaching-course-title {
   font-size: $base-font-size;
-  font-weight: 400;
+  font-weight: $body-font-weight;
 }
 
 .teaching-course-role {
@@ -405,7 +405,8 @@ hr {
 
   .publication-title {
     display: inline-block;       // title container inline-block
-    font-weight: 700;
+    font-weight: $body-font-weight;
+    color: var(--color-accent-700); // blue whether or not the title is a link
     font-size: $base-font-size;
     margin-bottom: 2px;
     line-height: 1.4;
@@ -413,6 +414,10 @@ hr {
 
   .pub-authors {
     font-size: $base-font-size;
+
+    strong {
+      font-weight: 600;          // your own name: semi-bold
+    }
     margin-bottom: 2px;
     line-height: 1.5;
   }

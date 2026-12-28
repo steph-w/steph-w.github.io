@@ -3,6 +3,7 @@ body {
   font-family: $base-font-family;
   //font-feature-settings: "kern", "liga", "pnum";
   font-size: $base-font-size;
+  font-weight: $body-font-weight;
   line-height: $base-line-height;
 }
 
@@ -36,7 +37,7 @@ h4 {
 h5,
 h6 {
   font-size: $base-font-size;
-  font-weight: normal;
+  font-weight: $body-font-weight;
   color: var(--color-neutral-600);
   margin: 0 0 var(--space-1);
 }
@@ -46,7 +47,7 @@ p {
 
   &.lead {
     font-size: $base-font-size;
-    font-weight: normal;
+    font-weight: $body-font-weight;
   }
 }
 

@@ -19,9 +19,14 @@
 }
 
 // Typography
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&display=swap');
-$title-font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
-$base-font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+// Trying a serif. To go back to Noto Sans, swap these three lines for the commented ones below.
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300;600;700&display=swap');
+$title-font-family: "Merriweather", Georgia, "Times New Roman", serif;
+$base-font-family: "Merriweather", Georgia, "Times New Roman", serif;
+$body-font-weight: 300; // Merriweather Light; use 400 with Noto Sans
+// @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&display=swap');
+// $title-font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+// $base-font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
 
 // Font Sizes: the site uses exactly three text styles.
 //   heading: $heading-font-size, bold   (name, page/section titles)
