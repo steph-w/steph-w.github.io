@@ -72,7 +72,7 @@ hr {
   display: flow-root;          // sits beside the floated photo instead of under it
   margin: 0 0 var(--space-3);
   padding: var(--space-2) var(--space-3);
-  background: color-mix(in srgb, var(--color-accent-700) 8%, transparent);
+  background: var(--color-accent-tint);
   border-left: 3px solid var(--color-accent-700);
 }
 
@@ -90,7 +90,7 @@ hr {
   border-radius: 0;
   object-fit: cover;
   object-position: 35% center; // face sits slightly left of centre in the source photo
-  border: 1px solid var(--color-divider);
+  border: 2px solid color-mix(in srgb, var(--color-accent-700) 45%, transparent); // same light blue as the paper link boxes
 }
 
 .profile-contact {
@@ -273,6 +273,16 @@ hr {
   display: flex;
   flex-direction: column;
   gap: 8px;
+  max-height: 220px;           // about 4 updates visible; the rest scroll
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-accent-tint);
+  border-radius: 4px;
+
+  &:focus-visible {
+    outline: 2px solid color-mix(in srgb, var(--color-accent-700) 45%, transparent);
+    outline-offset: 2px;
+  }
 }
 
 .news-row {
@@ -429,7 +439,29 @@ hr {
   }
 
   .pub-links {
-    font-size: $base-font-size;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 4px;
+  }
+
+  a.pub-pill {
+    display: inline-block;
+    font-size: 11px;             // smaller label text...
+    line-height: 16.8px;         // ...in the same-height box as before (12px x 1.4)
+    padding: 1px 7px;
+    color: var(--color-accent-700);
+    border: 1px solid color-mix(in srgb, var(--color-accent-700) 45%, transparent);
+    border-radius: 4px;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: var(--color-accent-700);
+      background: var(--color-accent-tint); // same light baby blue as the banner and Updates box
+      border-color: var(--color-accent-700);
+      text-decoration: none;
+    }
   }
   // border-bottom: 1px dashed lighten($light-gray-color, 10%);
 }

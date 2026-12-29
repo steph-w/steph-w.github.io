@@ -24,20 +24,18 @@
   {% assign links = "" %}
 
   {% if article.link and link_url %}
-    {% assign links = links | append: '<a class="link" href="' | append: link_url | append: '">' | append: link_label | append: '</a>' %}
+    {% assign links = links | append: '<a class="pub-pill" href="' | append: link_url | append: '">' | append: link_label | append: '</a>' %}
   {% endif %}
 
   {% if article.blogpost and article.blogpost.url %}
-    {% if links != "" %}{% assign links = links | append: ' | ' %}{% endif %}
-    {% assign links = links | append: '<a class="link" href="' | append: article.blogpost.url | append: '">Blog post</a>' %}
+    {% assign links = links | append: '<a class="pub-pill" href="' | append: article.blogpost.url | append: '">Blog post</a>' %}
   {% endif %}
 
   {% if article.press and article.press.url %}
-    {% if links != "" %}{% assign links = links | append: ' | ' %}{% endif %}
-    {% assign links = links | append: '<a class="link" href="' | append: article.press.url | append: '">' | append: article.press.title | append: '</a>' %}
+    {% assign links = links | append: '<a class="pub-pill" href="' | append: article.press.url | append: '">' | append: article.press.title | append: '</a>' %}
   {% endif %}
 
   {% if links != "" %}
-    <p class="pub-links">[{{ links }}]</p>
+    <p class="pub-links">{{ links }}</p>
   {% endif %}
 </article>

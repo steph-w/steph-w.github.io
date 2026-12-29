@@ -7,10 +7,9 @@ title: Home
 <section class="post-list">
   <div class="container">
     <h4>Updates</h4>
-    <div id="news-list">
-    {% assign news_visible_count = 4 %}
+    <div id="news-list" tabindex="0" aria-label="Updates (scrollable)">
     {% for post in site.data.news %}
-    <article class="news-item{% if forloop.index > news_visible_count %} news-item-extra news-item-hidden{% endif %}">
+    <article class="news-item">
       <div class="news-row">
         <p class="news-date">{{ post.date | date: '%m/%Y' }}</p>
         <p>{{ post.description | markdownify | remove: '<p>' | remove: '</p>' }}</p>
@@ -18,10 +17,6 @@ title: Home
     </article>
     {% endfor %}
     </div>
-    {% assign news_count = site.data.news | size %}
-    {% if news_count > news_visible_count %}
-    <button id="news-toggle" class="news-toggle" type="button">Show {{ news_count | minus: news_visible_count }} more</button>
-    {% endif %}
   </div>
 </section>
 <section class="post-list">
@@ -68,20 +63,3 @@ title: Home
     <a href="{{ '/assets/media/stephanie_wang_CV.pdf' | prepend: site.baseurl | prepend: site.url }}">CV</a>
   </div>
 </section> -->
-<script>
-  (function () {
-    var toggle = document.getElementById('news-toggle');
-    if (!toggle) return;
-    var showMoreLabel = toggle.textContent;
-    var showFewerLabel = 'Show fewer';
-    toggle.addEventListener('click', function () {
-      var expanded = toggle.getAttribute('aria-expanded') === 'true';
-      var nextExpanded = !expanded;
-      document.querySelectorAll('#news-list .news-item-extra').forEach(function (item) {
-        item.classList.toggle('news-item-hidden', !nextExpanded);
-      });
-      toggle.setAttribute('aria-expanded', String(nextExpanded));
-      toggle.textContent = nextExpanded ? showFewerLabel : showMoreLabel;
-    });
-  })();
-</script>
