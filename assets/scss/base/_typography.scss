@@ -7,7 +7,7 @@ body {
   line-height: $base-line-height;
 }
 
-// h1,
+h1,
 h2,
 h3,
 h4,
@@ -16,7 +16,7 @@ h6 {
   font-family: $title-font-family;
   font-size: $base-font-size;
   line-height: $heading-line-height;
-  margin: 0 0 var(--space-2);
+  margin: 0 0 var(--space-3);
   font-weight: 700;
 }
 
@@ -30,12 +30,13 @@ h4 {
 }
 
 h4 {
-  margin: 0 0 var(--space-2);
+  margin: 0 0 var(--space-3);
 }
 
 // h5/h6 are sub-labels (e.g. university names under Teaching): body size, grey, regular
 h5,
 h6 {
+  font-family: $base-font-family;
   font-size: $base-font-size;
   font-weight: $body-font-weight;
   color: var(--color-neutral-600);
