@@ -6,7 +6,7 @@
   authors: __Stephanie Wang__, Emma Lurie, Kevin T. Greene, Ro Encarnación, Jacob N. Shapiro, Danaé Metaxa
   featured: true
 
-- title: "Assessing the Effect of Generative AI Search on User Behaviors and Publisher Traffic: A Field Experiment"
+- title: "Search as LLM Interface: Assessing the Impact of AI Overviews and AI Mode on Information Seeking and Publisher Referrals in a Field Experiment"
   venue: Working paper
   authors: __Stephanie Wang__\*, Jeffrey Gleason\*, Yakov Bart, Christo Wilson, Danaé Metaxa
   link:
@@ -39,7 +39,7 @@
   featured: true
 
 - title: "Lower Quantity, Higher Quality: Auditing News Content and User Perceptions on Twitter/X's Algorithmic versus Chronological Timelines"
-  venue: Proceedings of the ACM on Human-Computer Interaction (CSCW)
+  venue: ACM Conference on Computer-Supported Cooperative Work and Social Computing (CSCW)
   authors: __Stephanie Wang__\*, Shengchun Huang\*, Alvin Zhou, Danaé Metaxa
   date: 1. November 2024
   link:

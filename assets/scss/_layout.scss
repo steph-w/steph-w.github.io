@@ -362,7 +362,7 @@ hr {
 .pub-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 20px;                   // each paper reads as its own block
 }
 
 .teaching-institution {
@@ -420,8 +420,8 @@ hr {
 
   .publication-title {
     display: inline-block;       // title container inline-block
-    font-weight: $body-font-weight;
-    color: var(--color-accent-700); // blue whether or not the title is a link
+    font-weight: 700;
+    color: var(--color-text);    // titles aren't links; the Paper/Preprint box is
     font-size: $base-font-size;
     margin-bottom: 2px;
     line-height: 1.4;
@@ -439,7 +439,7 @@ hr {
 
   .pub-venue {
     font-size: $base-font-size;
-    color: var(--color-neutral-600);
+    color: var(--color-text);    // italics already set it apart; grey was too faint in Light
     margin-bottom: 2px;
   }
 

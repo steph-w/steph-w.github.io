@@ -5,18 +5,12 @@
   {% assign link_label = "Preprint" %}
 {% endif %}
 <article class="publication-item">
-  <div class="publication-title">
-    {% if article.link and link_url %}
-      <a class="link" href="{{ link_url }}">{{ article.title | markdownify }}</a>
-    {% else %}
-      {{ article.title | markdownify }}
-    {% endif %}
-  </div>
+  <div class="publication-title">{{ article.title | markdownify | remove: '<p>' | remove: '</p>' }}</div>
   <p class="pub-authors">{{ article.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>
   {% if article.venue and article.date %}
-    <p class="pub-venue">{{ article.venue }}, {{ article.date | date: '%Y' }}.</p>
+    <p class="pub-venue"><em>{{ article.venue }}</em>, {{ article.date | date: '%Y' }}.</p>
   {% elsif article.venue %}
-    <p class="pub-venue">{{ article.venue }}.</p>
+    <p class="pub-venue"><em>{{ article.venue }}</em>.</p>
   {% elsif article.date %}
     <p class="pub-venue">{{ article.date | date: '%Y' }}.</p>
   {% endif %}
