@@ -421,7 +421,17 @@ hr {
   .publication-title {
     display: inline-block;       // title container inline-block
     font-weight: 700;
-    color: var(--color-text);    // titles aren't links; the Paper/Preprint box is
+    color: var(--color-accent-700); // all titles blue, linked or not
+
+    a {
+      color: var(--color-accent-700);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--color-accent-800);
+        text-decoration: underline;
+      }
+    }
     font-size: $base-font-size;
     margin-bottom: 2px;
     line-height: 1.4;

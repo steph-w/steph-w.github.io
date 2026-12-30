@@ -5,7 +5,10 @@
   {% assign link_label = "Preprint" %}
 {% endif %}
 <article class="publication-item">
-  <div class="publication-title">{{ article.title | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+  {% assign title_html = article.title | markdownify | remove: '<p>' | remove: '</p>' %}
+  <div class="publication-title">
+    {% if article.link and link_url %}<a href="{{ link_url }}">{{ title_html }}</a>{% else %}{{ title_html }}{% endif %}
+  </div>
   <p class="pub-authors">{{ article.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>
   {% if article.venue and article.date %}
     <p class="pub-venue"><em>{{ article.venue }}</em>, {{ article.date | date: '%Y' }}.</p>
