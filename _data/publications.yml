@@ -29,6 +29,7 @@
   date: 1. July 2026
   link:
     url: https://arxiv.org/abs/2609.33743
+    label: arXiv
 
 - title: "Do Language Models Pass the Bechdel Test? Auditing Gender Biases in LLM-Generated Screenplays"
   venue: ACM Conference on Fairness, Accountability, and Transparency (FAccT)

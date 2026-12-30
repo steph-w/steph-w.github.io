@@ -4,6 +4,7 @@
 {% if article.link.url == nil and article.link.preprint %}
   {% assign link_label = "Preprint" %}
 {% endif %}
+{% if article.link.label %}{% assign link_label = article.link.label %}{% endif %}
 <article class="publication-item">
   {% assign title_html = article.title | markdownify | remove: '<p>' | remove: '</p>' %}
   <div class="publication-title">
